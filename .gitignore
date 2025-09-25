@@ -1,0 +1,35 @@
+# Rust
+target/
+Cargo.lock
+*.pdb
+
+# Rustlings - garder seulement mes solutions
+info.toml
+README.md
+flake.*
+.devcontainer/
+.github/
+.vscode/
+dev/
+
+# Rustlings - garder seulement /exercises
+/solutions/
+/tools/
+/src/
+rustlings
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+#ça doit être un truc spécifique à une extension vscode, osef
+rust-analyzer.toml
