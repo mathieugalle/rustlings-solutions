@@ -5,7 +5,6 @@ Cargo.lock
 
 # Rustlings - garder seulement mes solutions
 info.toml
-README.md
 flake.*
 .devcontainer/
 .github/
@@ -18,6 +17,8 @@ dev/
 /src/
 rustlings
 
+# on garde mon README, mais pas tout ceux des exos
+/exercises/**/README.md
 # OS
 .DS_Store
 Thumbs.db
